@@ -24,7 +24,7 @@ function createMessage() {
     messages.push({
         x: Math.random() * canvas.width,
         y: canvas.height,
-        text: "✨ Eid Mubarak ✨",
+        text: "✨ I Love You ✨",
         speed: Math.random() * 1 + 0.5,
         life: 200
     });
